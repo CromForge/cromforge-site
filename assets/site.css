@@ -1,0 +1,78 @@
+@font-face{font-family:"Chakra Petch";src:url(/assets/chakra-petch-700.woff2) format("woff2");font-weight:700;font-display:swap}
+/* Studio colours come from the logo. .purr uses the game's own palette. */
+:root{--bg:#15161a;--ink:#f1e6cc;--muted:#a9adb8;--link:#ffc23d;--btn:#ff7a1a;--btn-ink:#15161a;--edge:#b84d05;--gutter:max(20px,calc((100% - 1120px)/2))}
+.purr{--bg:#fff8ec;--ink:#3b2630;--muted:#6b4c55;--link:#7a3a4a;--btn:#b8485a;--btn-ink:#fff;--edge:#7a3a4a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--link)}
+a:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,.btn,nav a{font-family:"Chakra Petch",system-ui,sans-serif;font-weight:700}
+h1{font-size:clamp(38px,5.4vw,68px);line-height:1.04;letter-spacing:-.015em;margin:0 0 20px;text-wrap:balance}
+h2{font-size:clamp(28px,3.4vw,38px);line-height:1.15;margin:0 0 24px}
+h3{font-size:21px;line-height:1.25;margin:0 0 6px}
+p{margin:0 0 16px;max-width:62ch}
+.lead{font-size:20px}
+.muted{color:var(--muted)}
+header{display:flex;gap:24px;align-items:center;justify-content:space-between;padding:16px var(--gutter)}
+.brand img{height:48px;width:auto}
+.brand .word{height:22px}
+nav{display:flex;gap:24px}
+nav a{text-decoration:none;color:var(--ink);font-size:17px;padding:8px 0}
+nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.band{padding:clamp(48px,6vw,80px) var(--gutter)}
+.btns{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center;margin:24px 0 0}
+.btn{display:inline-block;background:var(--btn);color:var(--btn-ink);font-size:18px;line-height:1.3;text-decoration:none;padding:13px 24px 12px;box-shadow:inset 0 -4px var(--edge);clip-path:polygon(8px 0,calc(100% - 8px) 0,100% 8px,100% calc(100% - 8px),calc(100% - 8px) 100%,8px 100%,0 calc(100% - 8px),0 8px)}
+.btn:hover{filter:brightness(1.08)}
+.btn:focus-visible{outline:0;box-shadow:inset 0 0 0 4px var(--btn-ink)}
+footer{color:var(--muted);font-size:15px;padding:28px var(--gutter)}
+footer a{margin-right:20px;display:inline-block}
+
+/* Studio home */
+.forge{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:end;padding:40px var(--gutter) 0;overflow:hidden}
+.forge>div:first-child{align-self:center;padding-bottom:40px}
+.anvil{position:relative}
+.anvil>img{position:relative;width:100%}
+.anvil svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.floor{background:#f1e6cc;color:#23252b;--muted:#565b67;--link:#8f3a00;--ink:#23252b}
+.game{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);background:#15161a;color:#f1e6cc;--muted:#a9adb8;--link:#ffc23d}
+.game img{width:100%;height:100%;object-fit:cover;image-rendering:pixelated}
+.game>div{padding:32px;align-self:center}
+.game h3{font-size:32px}
+
+/* Purrsweeper */
+.garden{background:#9fd39a;border-block:4px solid #3b2630}
+.garden img{margin:0 auto;image-rendering:pixelated}
+.intro{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px 56px;align-items:center;padding-block:44px}
+.intro h1{margin-bottom:12px}
+.intro p{margin-bottom:0}
+.intro .btns{flex-direction:column;gap:10px;margin:0}
+.shelf{background:#3b2630;color:#fff8ec;--link:#f9d270}
+.shots{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.cards div{background:#f7e0b5;border:3px solid #3b2630;box-shadow:inset 0 4px #fff8ec,inset 0 -6px #eec48f;padding:22px 22px 26px}
+.cards p{margin:0}
+.know{padding-top:0}
+.know>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 40px}
+.adopt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,430px);gap:32px;align-items:center;padding-block:36px;border-bottom:0}
+.adopt h2{margin:0}
+.adopt .btns{margin-top:20px}
+
+@media(max-width:960px){
+.shots{display:flex;overflow-x:auto;margin:0 -20px;padding:4px 20px 16px}
+.shots a{flex:none;width:210px}
+.cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:720px){
+.forge,.game,.intro,.adopt,.know>div{grid-template-columns:minmax(0,1fr)}
+.forge{gap:0;padding-top:24px}
+.forge>div:first-child{padding-bottom:28px}
+.anvil{width:min(100%,360px);margin:0 auto}
+.game>div{padding:24px}
+.intro .btns{align-items:flex-start}
+.brand img{height:40px}
+.brand .word{height:18px}
+}
+@media(max-width:560px){.cards{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
