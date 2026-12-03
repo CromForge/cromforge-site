@@ -59,6 +59,19 @@ footer a{margin-right:20px;display:inline-block}
 .adopt h2{margin:0}
 .adopt .btns{margin-top:20px}
 
+/* Privacy policy */
+.policy{padding:20px var(--gutter) 56px;overflow-wrap:break-word}
+.policy section,.policy hr{max-width:720px;margin-inline:0}
+.policy p,.policy li{max-width:none}
+.policy h1{font-size:clamp(32px,4.4vw,48px);line-height:1.1;margin-bottom:16px}
+.policy h3{font-size:24px;margin:44px 0 12px}
+.policy section,.policy h3{scroll-margin-top:20px}
+.policy ul,.policy ol{margin:0 0 16px;padding-left:24px}
+.policy li{margin-bottom:10px}
+.policy li::marker{color:var(--btn);font-weight:700}
+.policy hr{border:0;border-top:4px solid var(--ink);margin-block:64px}
+.langs a{display:inline-block;padding:8px 0;margin-right:20px;font-weight:700}
+
 @media(max-width:960px){
 .shots{display:flex;overflow-x:auto;margin:0 -20px;padding:4px 20px 16px}
 .shots a{flex:none;width:210px}
