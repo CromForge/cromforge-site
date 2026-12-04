@@ -17,12 +17,12 @@
 <main class="policy">
 <p class="langs"><a href="#en">English</a> <a href="#es" lang="es">Español</a></p>
 <section id="en"><h1>Purrsweeper — Privacy Policy</h1>
-<p><em>Last updated: 29 November 2026 (version 1.2.0: age signals)</em></p>
+<p><em>Last updated: [DATE] (players under 13, Google Play Games sign-in, corrections)</em></p>
 <p>Purrsweeper ("the game") is made by Crom Forge ("we"). This policy explains what data the game uses and why.</p>
 <h3>The short version</h3>
 <ul>
 <li>We don't have accounts of our own, and we don't ask you for your name, your email or any personal details. We never ask for your location or your contacts.</li>
-<li>Your progress is saved on your device. If you choose to sign in with Google Play Games, it is also backed up to your Google account, so you can get it back on another device.</li>
+<li>Your progress is saved on your device. If you are signed in to Google Play Games, it is also backed up to your Google account, so you can get it back on another device.</li>
 <li>The game shows ads from Google AdMob. To show and measure ads, Google collects some device data, as described below.</li>
 <li>From version 1.0.1 the game uses Google Firebase to measure how it is played and to report crashes. In the EEA, the UK and Switzerland this is off until you agree in Google's consent message.</li>
 <li>Purchases are handled by Google Play or the App Store. We never see your payment details.</li>
@@ -46,14 +46,16 @@
 <h3>Data that stays on your device</h3>
 <p>The game saves your progress, your cat's name, your house, your settings and your language on your device, so you can
 keep playing. It is not sent to us. Unless you sign in with Google Play Games (see the next section), it is not sent to anyone
-else either. Uninstalling the game (or clearing its storage) deletes the copy on your device.</p>
+else either. Uninstalling the game (or clearing its storage) deletes the copy on your device. If Android's own backup is on, Android may also keep a copy of this
+data in your Google account, and you can turn that off or delete it in your device settings.</p>
 <p><strong>Play stats (optional).</strong> The game keeps a short local log on your device: your last 300 level attempts (level,
 board size, win / lose / quit, seconds, taps, stars) and how many fish you earned and spent, by kind. It has no name, no
 ID and no location, and nothing is sent automatically. In Settings, SEND PLAY STATS opens your mail app with a summary
 addressed to support@cromforge.dev; you read it and decide whether to send it. We use it only to balance the game.</p>
 <h3>Google Play Games (optional, Android)</h3>
-<p>On Android you can sign in with Google Play Games. It is optional: if you don't sign in, or you are offline, the game
-works the same and keeps everything on your device. If you sign in, the game uses Google Play Games Services, which is
+<p>On Android the game works with Google Play Games. If you have a Play Games profile, Google may sign you in automatically when
+the game starts. It is optional: you can turn automatic sign-in off in the Google Play Games app. If you are not signed in, or
+you are offline, the game works the same and keeps everything on your device. If you are signed in, the game uses Google Play Games Services, which is
 provided and run by Google:</p>
 <ul>
 <li><strong>Your player profile.</strong> Google gives the game your Play Games player ID and gamer profile (such as your player name) so
@@ -74,7 +76,7 @@ data is stored by Google under your Google account, and is governed by the Googl
 <p>If you turn on reminders, the game schedules <strong>local</strong> notifications on your device (for example "Michi is hungry!").
 Nothing is sent to a server. You can turn them off in the game's Settings or in your device settings.</p>
 <h3>Advertising (Google AdMob)</h3>
-<p>The game uses the Google Mobile Ads SDK to show a banner on the menu, ads between games, and optional rewarded ads.
+<p>The game uses the Google Mobile Ads SDK to show ads between games and optional rewarded ads.
 To do this, Google may collect:</p>
 <ul>
 <li>device identifiers (such as the advertising ID on Android),</li>
@@ -88,7 +90,7 @@ are shown. You can change your choice later in the game: Settings, MORE, PRIVACY
 device's advertising identifier.</p>
 <p>Learn more: How Google uses information from sites or apps that use its services,
 <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a> · Google Privacy Policy, <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
-<p>You can reset or limit your advertising ID in your device settings. Buying "Remove ads" turns off the banner and the
+<p>You can reset or limit your advertising ID in your device settings. Buying "Remove ads" turns off the
 ads between games.</p>
 <h3>Game analytics and crash reports (Google Firebase)</h3>
 <p>From version 1.0.1 the game uses Google Analytics for Firebase and Firebase Crashlytics, to see which campaigns bring
@@ -115,26 +117,38 @@ analytics data linked to your copy of the game, write to support@cromforge.dev.<
 confirmation of what you bought, so the game can deliver it and restore it on a new device. If the game asks you to rate it on
 Android, the rating window is shown by Google Play.</p>
 <h3>Children</h3>
-<p>The game is not directed at children under 13, and we do not knowingly collect personal information from them. If
-you believe a child has provided personal information, contact us and we will help remove it.</p>
+<p>The game is not directed at children under 13, and we don't ask anyone for personal information. In some places Google Play
+tells the game that a player is under 13 (see "Age signals" below). That player can go on playing, and then:</p>
+<ul>
+<li>Google AdMob is told to treat the player as a child: only ads that are not personalised, with the rating "G". Game analytics is off.</li>
+<li>Identifiers (such as the Play Games player ID, the installation identifier of crash reports and the technical data AdMob
+needs to show an ad) are used only to run the game, keep the player signed in, save progress, fix crashes, show and limit ads that
+are not personalised, and prevent fraud.</li>
+<li>We don't use them to contact the child, to build a profile or for personalised ads. The two settings above are how we make sure of it.</li>
+<li>If the child is signed in to Google Play Games, the cloud save (with the cat's name) is kept in the child's Google account, and
+best times can appear on the leaderboards with the Play Games name, depending on the settings of that profile.</li>
+</ul>
+<p>Parents can ask us what data there is about their child, ask us to help delete it, and refuse any further use. Write to
+<a href="mailto:support@cromforge.dev">support@cromforge.dev</a>, or follow the steps in <a href="#delete-data">Delete your data</a>.</p>
 <h3>Age signals (Android)</h3>
-<p>Where the law requires it (for example in some US states and in Brazil), the game asks Google Play for an age range. If you are under 18, or your age is unknown there, we tell our ad provider (Google AdMob) to apply its protections for minors (non-personalised ads only) and we switch off advertising data in our game analytics; for players under 13 we also switch off game analytics. We do not store your age or age range; the game only keeps this ad setting on your device. This information is used only to comply with these laws, never for advertising or profiling.</p>
+<p>Where the law requires it (for example in some US states and in Brazil), the game asks Google Play for an age range. If you are under 18, or your age is unknown there, we tell our ad provider (Google AdMob) to apply its protections for minors (non-personalised ads only) and we switch off advertising data in our game analytics; for players under 13 we also switch off game analytics. We do not store your age or age range. The game only keeps this ad setting on your device (Android's own backup, if it is on, may copy it to your Google account). This information is used only to comply with these laws, never for advertising or profiling.</p>
 <h3>Your rights</h3>
-<p>Depending on where you live (for example under the GDPR or the CCPA), you may have the right to access, correct or
-delete your data, or to object to its use. We don't hold personal data about you on our servers. For data collected by
+<p>Depending on where you live (for example under the GDPR or the CCPA), you may have the right to access, correct, move or
+delete your data, to limit or object to its use, and to withdraw your consent at any time. If you are in the EU, you can also complain
+to your data protection authority (in Spain, the AEPD: <a href="https://www.aepd.es">www.aepd.es</a>). We don't hold personal data about you on our servers. For data collected by
 Google for advertising or game analytics, or stored by Google for Play Games, you can use Google's tools linked above
 or contact us, and we will help. To delete your data, follow the steps in <a href="#delete-data">Delete your data</a>.</p>
 <h3>Changes</h3>
 <p>If this policy changes, we will update this page and the date above.</p>
 <h3>Contact</h3>
 <p>Crom Forge · <a href="mailto:support@cromforge.dev">support@cromforge.dev</a></p></section><hr><section id="es" lang="es"><h1>Purrsweeper — Política de privacidad</h1>
-<p><em>Última actualización: 29 de noviembre de 2026 (versión 1.2.0: señales de edad)</em></p>
+<p><em>Última actualización: [FECHA] (jugadores menores de 13 años, inicio de sesión en Google Play Juegos, correcciones)</em></p>
 <p>Purrsweeper ("el juego") está hecho por Crom Forge ("nosotros"). Esta política explica qué datos usa el
 juego y para qué.</p>
 <h3>En resumen</h3>
 <ul>
 <li>No tenemos cuentas propias y no te pedimos nombre, correo ni ningún dato personal. Nunca pedimos tu ubicación ni tus contactos.</li>
-<li>Tu progreso se guarda en tu dispositivo. Si decides iniciar sesión con Google Play Juegos, también se guarda una copia en tu cuenta de Google, para que puedas recuperarlo en otro dispositivo.</li>
+<li>Tu progreso se guarda en tu dispositivo. Si has iniciado sesión en Google Play Juegos, también se guarda una copia en tu cuenta de Google, para que puedas recuperarlo en otro dispositivo.</li>
 <li>El juego muestra anuncios de Google AdMob. Para mostrarlos y medirlos, Google recoge algunos datos del dispositivo,
   como se explica abajo.</li>
 <li>Desde la versión 1.0.1 el juego usa Google Firebase para medir cómo se juega y para informar de errores. En el EEE, el Reino Unido y Suiza está desactivado hasta que lo aceptes en el mensaje de consentimiento de Google.</li>
@@ -159,15 +173,17 @@ juego y para qué.</p>
 <h3>Datos que se quedan en tu dispositivo</h3>
 <p>El juego guarda en tu dispositivo tu progreso, el nombre de tu gato, tu casa, tus ajustes y tu idioma, para que
 puedas seguir jugando. No se envían a nosotros. Si no inicias sesión con Google Play Juegos (ver la sección siguiente), tampoco se envían a
-nadie más. Al desinstalar el juego (o borrar sus datos) se elimina la copia de tu dispositivo.</p>
+nadie más. Al desinstalar el juego (o borrar sus datos) se elimina la copia de tu dispositivo. Si la copia de seguridad de Android está activada, Android también puede
+guardar una copia de estos datos en tu cuenta de Google, y puedes desactivarla o borrarla en los ajustes del dispositivo.</p>
 <p><strong>Estadísticas de juego (opcional).</strong> El juego guarda en tu dispositivo un registro corto: tus últimos 300 intentos de
 nivel (nivel, tamaño del tablero, ganado / perdido / abandonado, segundos, toques, estrellas) y cuántos peces ganaste y
 gastaste, por tipo. No lleva nombre, identificador ni ubicación, y no se envía nada automáticamente. En Ajustes, ENVIAR
 ESTADÍSTICAS abre tu aplicación de correo con un resumen dirigido a support@cromforge.dev; tú lo lees y decides si lo
 envías. Lo usamos solo para equilibrar el juego.</p>
 <h3>Google Play Juegos (opcional, Android)</h3>
-<p>En Android puedes iniciar sesión con Google Play Juegos. Es opcional: si no inicias sesión, o no tienes conexión, el juego
-funciona igual y lo guarda todo en tu dispositivo. Si inicias sesión, el juego usa Google Play Games Services, que ofrece y gestiona
+<p>En Android el juego funciona con Google Play Juegos. Si tienes un perfil de Play Juegos, Google puede iniciar tu sesión
+automáticamente al abrir el juego. Es opcional: puedes desactivar el inicio de sesión automático en la aplicación Google Play Juegos.
+Si no has iniciado sesión, o no tienes conexión, el juego funciona igual y lo guarda todo en tu dispositivo. Si has iniciado sesión, el juego usa Google Play Games Services, que ofrece y gestiona
 Google:</p>
 <ul>
 <li><strong>Tu perfil de jugador.</strong> Google le da al juego tu ID de jugador y tu perfil de Play Juegos (por ejemplo, tu nombre de jugador) para
@@ -187,7 +203,7 @@ guarda Google en tu cuenta de Google y se rigen por la Política de Privacidad d
 <p>Si activas los avisos, el juego programa notificaciones <strong>locales</strong> en tu dispositivo (por ejemplo "¡Michi tiene
 hambre!"). No se envía nada a ningún servidor. Puedes desactivarlos en los Ajustes del juego o del dispositivo.</p>
 <h3>Publicidad (Google AdMob)</h3>
-<p>El juego usa el SDK de Google Mobile Ads para mostrar un banner en el menú, anuncios entre partidas y anuncios con
+<p>El juego usa el SDK de Google Mobile Ads para mostrar anuncios entre partidas y anuncios con
 recompensa opcionales. Para ello, Google puede recoger:</p>
 <ul>
 <li>identificadores del dispositivo (como el ID de publicidad en Android),</li>
@@ -201,7 +217,7 @@ mostrar anuncios personalizados. Puedes cambiar tu elección más adelante en el
 rastreo y los anuncios no usan el identificador publicitario del dispositivo.</p>
 <p>Más información: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a> · <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
 <p>Puedes restablecer o limitar tu ID de publicidad en los ajustes del dispositivo. Al comprar "Quitar anuncios"
-desaparecen el banner y los anuncios entre partidas.</p>
+desaparecen los anuncios entre partidas.</p>
 <h3>Analítica del juego e informes de errores (Google Firebase)</h3>
 <p>Desde la versión 1.0.1 el juego usa Google Analytics para Firebase y Firebase Crashlytics, para saber qué campañas traen
 jugadores, dónde se atascan, equilibrar el juego y corregir errores.</p>
@@ -229,13 +245,26 @@ juego, escribe a support@cromforge.dev.</p>
 Solo recibimos la confirmación de lo que has comprado, para entregarlo y restaurarlo en otro dispositivo. Si el juego te pide que lo valores en
 Android, la ventana de valoración la muestra Google Play.</p>
 <h3>Menores</h3>
-<p>El juego no está dirigido a menores de 13 años y no recogemos a sabiendas datos personales suyos. Si crees que un menor
-nos ha facilitado datos personales, escríbenos y te ayudaremos a eliminarlos.</p>
+<p>El juego no está dirigido a menores de 13 años y no pedimos datos personales a nadie. En algunos lugares, Google Play indica al
+juego que un jugador tiene menos de 13 años (ver "Señales de edad" más abajo). Ese jugador puede seguir jugando, y entonces:</p>
+<ul>
+<li>Pedimos a Google AdMob que lo trate como a un niño: solo anuncios no personalizados, con la clasificación "G". La analítica del juego está desactivada.</li>
+<li>Los identificadores (como el ID de jugador de Play Juegos, el identificador de instalación de los informes de errores y los datos
+técnicos que AdMob necesita para mostrar un anuncio) se usan solo para que el juego funcione, mantener la sesión iniciada, guardar el
+progreso, corregir errores, mostrar y limitar anuncios no personalizados y prevenir el fraude.</li>
+<li>No los usamos para contactar con el menor, crear un perfil ni mostrar anuncios personalizados. Los dos ajustes anteriores son la forma de asegurarlo.</li>
+<li>Si el menor ha iniciado sesión en Google Play Juegos, la partida en la nube (con el nombre del gato) se guarda en su cuenta de
+Google, y sus mejores tiempos pueden aparecer en las clasificaciones con su nombre de Play Juegos, según los ajustes de ese perfil.</li>
+</ul>
+<p>Los padres, madres o tutores pueden preguntarnos qué datos hay sobre el menor, pedirnos ayuda para borrarlos y negarse a que se
+sigan usando. Escribe a <a href="mailto:support@cromforge.dev">support@cromforge.dev</a> o sigue los pasos de
+<a href="#borrar-datos">Borra tus datos</a>.</p>
 <h3>Señales de edad (Android)</h3>
-<p>Donde la ley lo exige (por ejemplo, en algunos estados de EE. UU. y en Brasil), el juego pide a Google Play un rango de edad. Si tienes menos de 18 años, o allí no se conoce tu edad, pedimos a nuestro proveedor de anuncios (Google AdMob) que aplique sus protecciones para menores (solo anuncios no personalizados) y desactivamos los datos de publicidad en la analítica del juego; para menores de 13 años también desactivamos la analítica del juego. No guardamos tu edad ni tu rango de edad; el juego solo guarda este ajuste de anuncios en tu dispositivo. Esta información se usa solo para cumplir estas leyes, nunca para publicidad ni para crear perfiles.</p>
+<p>Donde la ley lo exige (por ejemplo, en algunos estados de EE. UU. y en Brasil), el juego pide a Google Play un rango de edad. Si tienes menos de 18 años, o allí no se conoce tu edad, pedimos a nuestro proveedor de anuncios (Google AdMob) que aplique sus protecciones para menores (solo anuncios no personalizados) y desactivamos los datos de publicidad en la analítica del juego; para menores de 13 años también desactivamos la analítica del juego. No guardamos tu edad ni tu rango de edad. El juego solo guarda este ajuste de anuncios en tu dispositivo (la copia de seguridad de Android, si está activada, puede copiarlo a tu cuenta de Google). Esta información se usa solo para cumplir estas leyes, nunca para publicidad ni para crear perfiles.</p>
 <h3>Tus derechos</h3>
-<p>Según dónde vivas (por ejemplo, con el RGPD), puedes tener derecho a acceder a tus datos, rectificarlos, suprimirlos u
-oponerte a su uso. No guardamos datos personales tuyos en nuestros servidores. Para los datos que Google recoge para
+<p>Según dónde vivas (por ejemplo, con el RGPD), puedes tener derecho a acceder a tus datos, rectificarlos, llevártelos o
+suprimirlos, a limitar su uso u oponerte a él, y a retirar tu consentimiento cuando quieras. Si estás en la UE, también puedes reclamar
+ante la autoridad de protección de datos (en España, la AEPD: <a href="https://www.aepd.es">www.aepd.es</a>). No guardamos datos personales tuyos en nuestros servidores. Para los datos que Google recoge para
 publicidad o analítica del juego, o que guarda para Play Juegos, puedes usar las herramientas de Google enlazadas arriba o escribirnos y te ayudaremos. Para borrar tus datos, sigue los pasos de <a href="#borrar-datos">Borra tus datos</a>.</p>
 <h3>Cambios</h3>
 <p>Si esta política cambia, actualizaremos esta página y la fecha de arriba.</p>
